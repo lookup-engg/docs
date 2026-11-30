@@ -64,7 +64,7 @@
             ]
           },
           {
-            "group": "Share",
+            "group": "Share and track",
             "pages": [
               "share/index",
               "share/share-a-link",
@@ -90,7 +90,7 @@
             ]
           },
           {
-            "group": "Voices & avatars",
+            "group": "Voices and avatars",
             "pages": [
               "voices-and-avatars/index",
               "voices-and-avatars/public-voices-and-avatars",
@@ -112,7 +112,7 @@
             ]
           },
           {
-            "group": "Plans & account",
+            "group": "Plans and credits",
             "pages": [
               "plans-and-account/index",
               "plans-and-account/plans-and-pricing",
