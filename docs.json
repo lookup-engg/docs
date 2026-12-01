@@ -217,6 +217,86 @@
   },
   "redirects": [
     {
+      "source": "/creating-velotwin/overview",
+      "destination": "/voices-and-avatars",
+      "permanent": true
+    },
+    {
+      "source": "/creating-velotwin/steps-to-create",
+      "destination": "/voices-and-avatars",
+      "permanent": true
+    },
+    {
+      "source": "/creating-velotwin/best-practices",
+      "destination": "/voices-and-avatars",
+      "permanent": true
+    },
+    {
+      "source": "/creating-velotwin/common-issues",
+      "destination": "/help/fix-a-problem",
+      "permanent": true
+    },
+    {
+      "source": "/capture-screen/add-velotwin-face",
+      "destination": "/create/generate-with-avatar",
+      "permanent": true
+    },
+    {
+      "source": "/upload-recording/add-velotwin-face",
+      "destination": "/create/generate-with-avatar",
+      "permanent": true
+    },
+    {
+      "source": "/upload-pdfs-pngs/add-velotwin-face",
+      "destination": "/create/generate-with-avatar",
+      "permanent": true
+    },
+    {
+      "source": "/paste-a-link/add-velotwin-face",
+      "destination": "/create/generate-with-avatar",
+      "permanent": true
+    },
+    {
+      "source": "/capture-screen/select-voice",
+      "destination": "/voices-and-avatars",
+      "permanent": true
+    },
+    {
+      "source": "/upload-recording/select-voice",
+      "destination": "/voices-and-avatars",
+      "permanent": true
+    },
+    {
+      "source": "/upload-pdfs-pngs/select-voice",
+      "destination": "/voices-and-avatars",
+      "permanent": true
+    },
+    {
+      "source": "/paste-a-link/select-voice",
+      "destination": "/voices-and-avatars",
+      "permanent": true
+    },
+    {
+      "source": "/sharing-velo/download",
+      "destination": "/share/download-an-mp4",
+      "permanent": true
+    },
+    {
+      "source": "/workspaces/getting-started/quickstart",
+      "destination": "/get-started/make-your-first-video",
+      "permanent": true
+    },
+    {
+      "source": "/workspaces/settings/plans-billing",
+      "destination": "/plans-and-account/top-ups-invoices-and-payment",
+      "permanent": true
+    },
+    {
+      "source": "/workspaces/settings/usage",
+      "destination": "/plans-and-account/when-you-run-out-of-credits",
+      "permanent": true
+    },
+    {
       "source": "/capture-screen/:slug*",
       "destination": "/create/record-your-screen",
       "permanent": true
@@ -338,7 +418,7 @@
     },
     {
       "source": "/editing-velo/camera",
-      "destination": "/voices-and-avatars/clone-your-voice",
+      "destination": "/create/generate-with-avatar",
       "permanent": true
     },
     {
@@ -348,7 +428,7 @@
     },
     {
       "source": "/ai-script/how-the-ai-works",
-      "destination": "/create/choose-how-to-start",
+      "destination": "/get-started/how-the-velo-agent-works",
       "permanent": true
     },
     {
@@ -603,7 +683,7 @@
     },
     {
       "source": "/editing-velo/velotwin",
-      "destination": "/voices-and-avatars/clone-your-voice",
+      "destination": "/voices-and-avatars",
       "permanent": true
     },
     {
