@@ -12,6 +12,11 @@
     "css": "/custom.css"
   },
   "navigation": {
+    "global": {
+      "anchors": [
+        { "anchor": "Home", "icon": "house", "href": "/" }
+      ]
+    },
     "tabs": [
       {
         "tab": "Documentation",
@@ -19,8 +24,6 @@
           {
             "group": "Get started",
             "pages": [
-              "index",
-              "get-started/index",
               "get-started/welcome-to-velo",
               "get-started/sign-up-and-verify-your-email",
               "get-started/tour-the-home-screen",
