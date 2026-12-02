@@ -1,20 +1,22 @@
 ---
 title: "Brand Kit"
-og:description: "Set up your logo, fonts, colors and tone once, and Velo applies them to every new video."
-description: "Set up your logo, fonts, colors and tone once, and Velo applies them to every new video."
+og:description: "Set up your logo, fonts, colors and tone once, from your website or your brand files, and Velo applies them to every new video."
+description: "Set up your logo, fonts, colors and tone once, from your website or your brand files, and Velo applies them to every new video."
 ---
 
 **Plans:** Free (work email), Pro, Ultra · **Role:** Admin, Owner (to edit) · **Uses credits:** No (setting it up); Yes (adding a logo to a video)
 
 Set up your brand once, and Velo applies it to every new video.
 
-<Frame caption="Create a Brand Kit from your website, then review each tab.">
-  <video controls preload="metadata" playsInline poster="/images/brand-kit/brand-kit-poster.jpg" src="/images/brand-kit/brand-kit.mp4" aria-label="Narrated video: selecting Brand Kit in the sidebar, choosing Create from website, then reviewing the Overview, Fonts, Colors, Intro/Outro and Samples tabs" className="w-full aspect-video rounded-xl"></video>
+{/* RE-RECORD (video, same path): the live clip still shows the old "Create from website" button and the old window. The new window has been in production since 2 Dec 2026, 21:27 IST. Do not record until Ronak signs off on the final window design. The embed below is the updated caption and aria-label for the re-recorded clip. */}
+<Frame caption="Create a Brand Kit from your website or your files, then review each tab.">
+  <video controls preload="metadata" playsInline poster="/images/brand-kit/brand-kit-poster.jpg" src="/images/brand-kit/brand-kit.mp4" aria-label="Narrated video: selecting Brand Kit in the sidebar, choosing Create Brand Kit, then reviewing the Overview, Fonts, Colors, Intro/Outro and Samples tabs" className="w-full aspect-video rounded-xl"></video>
 </Frame>
 
 ## How it works
 
-- **Velo learns from your website:** Velo reads your site and picks up your logo, colors, fonts, tone of voice and positioning. It also designs an intro and outro card for you.
+- **Velo learns from your website and your files:** Velo reads your site for your logo, colors, fonts, tone of voice and positioning. You can also add brand guidelines, decks and logos, and Velo uses those too.
+- **Velo designs your intro and outro:** You get an intro card and an outro card to start from.
 - **Every new video uses it:** You don't need to mention your brand in a prompt.
 - **Velo checks before going off-brand:** If a prompt asks for something your kit doesn't cover or contradicts, Velo asks first.
 - **Existing videos don't change:** Edits to your kit apply to new videos only.
@@ -22,13 +24,18 @@ Set up your brand once, and Velo applies it to every new video.
 ## Create your Brand Kit
 
 1. In the sidebar, select **Brand Kit**.
-2. Select **Create from website**.
-3. In **Enter your website**, enter your company's homepage (for example, yourcompany.com).
-4. Select **Create**.
+2. Select **Create Brand Kit**. The window always opens empty.
+3. In **Website**, enter your company's homepage (for example, yourcompany.com).
+4. Optional: drop in brand files, or add notes in **Additional Instructions (Optional)**. See [Regenerate Brand Kit](#regenerate-brand-kit) for file types and limits.
+5. Select **Create Brand Kit**.
+
+No website? Select **I don't have a website**, then add at least one file. The button stays grey until you do.
 
 Building a new kit takes a few minutes. You can leave the page while Velo works.
 
 If your workspace already has a kit, Velo reuses it, so it's ready right away. When you see **Your Brand Kit is ready**, your kit has **7** tabs, including **6** sample videos.
+
+A kit made from files alone can miss a field, such as the logo. The page then shows **Your Brand Kit needs a few more details** and lists what's missing. Add it by hand. Velo then makes the **6** sample videos about 10 minutes later.
 
 <Note>
 Use your main public homepage. Landing pages and sign-in pages give Velo less to work with.
@@ -36,10 +43,10 @@ Use your main public homepage. Landing pages and sign-in pages give Velo less to
 
 ## Brand Kit contents
 
-Velo fills in every tab except Pronunciations from your website. You can edit any of them.
+Velo fills in every tab except Pronunciations from your website and your files. You can edit any of them.
 
 - **Overview:** Your tagline, logos, tone of voice and positioning. Tone shapes how Velo writes every script and on-screen line.
-- **Fonts:** Typefaces for **Heading**, **Sub-Heading**, **Title**, **Body** and **Captions**. If your brand font isn't listed, upload the font file (up to **2 MB**).
+- **Fonts:** Typefaces for **Heading**, **Sub-Heading**, **Title**, **Body** and **Captions**. If your brand font isn't listed, upload the font file (up to **5 MB**).
 - **Colors:** Your primary, secondary, accent and background colors. Add a usage note to any color (for example, "accent for buttons only"), and Velo follows it.
 - **Intro/Outro:** The branded opening and closing scenes Velo designs for you, or your own clips (see [Intro/Outro](#intro-outro)).
 - **Aesthetics:** The visual motifs and motion style Velo uses in your videos.
@@ -87,15 +94,53 @@ If it doesn't sound right, change **How should it sound?** and select **Regenera
 - **Access:** Members can view the list. Only admins and owners can add and edit entries.
 - **Bulk import:** Import a CSV to add or update many entries at once. Imports never delete entries, and you can review changes before they apply.
 
-## Rebuild your Brand Kit
+<a id="regenerate-brand-kit"></a>
+<a id="update-from-files"></a>
+<a id="rebuild-your-brand-kit"></a>
 
-If your brand changes, Velo can rebuild your kit from your website.
+## Regenerate Brand Kit
 
-- **Regenerate:** Velo reads your website again, rebuilds the kit and remakes the **6** sample videos. It doesn't use credits.
-- **Create from website:** Velo creates the kit from the website you enter and reuses your existing kit when it can. Links you've already shared keep showing the brand they were sent with.
+When your brand changes, or you have brand files that should shape the kit, select **Regenerate Brand Kit**. It's the same window as **Create Brand Kit**, and it always opens empty. Files you added last time are not filled in.
+
+Adding files or instructions updates your kit and keeps your manual edits. A different website rebuilds it as a new brand.
+
+{/*
+VIDEO PLACEHOLDER (not yet generated): "Regenerate Brand Kit", narrated, 16:9, 30 seconds max.
+Story: select Regenerate Brand Kit, drop a guideline PDF, type a short instruction, select Regenerate Brand Kit, then show the updated Overview and Colors tabs and the line "Not changed by your files".
+Do not record until Ronak signs off on the final window design. Poster and mp4 paths are set when Myra approves the clip. Final embed:
+
+<Frame caption="Drop in your brand files, add an instruction and regenerate your kit.">
+  <video controls preload="metadata" playsInline poster="/images/brand-kit/brand-kit-regenerate-poster.jpg" src="/images/brand-kit/brand-kit-regenerate.mp4" aria-label="Narrated video: selecting Regenerate Brand Kit, dropping a brand guideline PDF, adding an instruction, selecting Regenerate Brand Kit, then reviewing the updated Overview and Colors tabs" className="w-full aspect-video rounded-xl"></video>
+</Frame>
+*/}
+
+1. In **Brand Kit**, select **Regenerate Brand Kit**.
+2. Under **Add your brand guidelines, decks, logos or fonts**, drop your files, or select the box to choose them.
+3. In **Additional Instructions (Optional)**, which is already open, add a note if you like.
+4. Select **Regenerate Brand Kit**.
+
+The button stays grey until you add a file or an instruction.
+
+The instructions box shows an example. It reads: *Our tagline is "Video that works as hard as you do." Keep the tone friendly. The SVG file is our logo.*
+
+Velo reads your files and changes only what they speak to. It keeps the rest and remakes the **6** sample videos. It doesn't use credits. When it finishes, the page shows **Not changed by your files** and lists what Velo left as it was. For example: *Not changed by your files: heading font, body font, logo, overview, positioning, aesthetics, colour usage notes*.
+
+- **Who can do it:** Admins and owners.
+- **File types:** PDF, PPTX, DOCX, TXT, MD, PNG, JPG, WEBP, SVG, ZIP and fonts. The window lists them under **Supported**. MP4 isn't supported here.
+- **Limits:** Up to **10** files and **200 MB** in all. Documents and images can be up to **50 MB** each. A ZIP can be up to **100 MB**, and a font up to **5 MB**.
+- **Instructions:** Up to **2,000** characters. You can name a tagline, a logo file or a website.
+- **Brand files only:** Add files about your brand. Anything else can end up in your kit.
+- **Fonts:** A font you drop in the window goes straight to the **Fonts** tab.
+- **If your files disagree:** Your instructions come first, then the newest dated document. Guidelines come before decks. {/* NEEDED: confirm with Niranjan that this order may be stated to users. It is in the agent prompts only. */}
+- **Your files stay in your workspace:** Velo uses the files you add for your kit only.
+- **Your edits stay:** Adding files or instructions keeps the changes you made by hand.
+- **A different website:** Change **Website** to rebuild the kit for that site as a new brand, with your files on top. This **replaces** your manual edits. Links you've already shared keep showing the brand they were sent with.
+- **Logo:** If your kit has no logo, Velo looks for one in your documents. If it can't tell which image is the logo, it leaves the logo empty. Or name a logo file in your instructions.
+- **Another brand's files:** If your files look like a different brand, Velo shows **Velo didn't update your Brand Kit**. Your kit and sample videos stay as they were.
+- **If an update fails:** Velo keeps your previous kit. Select **Regenerate Brand Kit** to try again.
 
 <Warning>
-Both options **replace** your manual edits. Copy down any changes you want to keep before you start.
+A different website replaces your manual edits. Copy down any changes you want to keep before you start. Adding files or instructions does not replace them.
 </Warning>
 
 ## Team access
@@ -105,6 +150,10 @@ Both options **replace** your manual edits. Copy down any changes you want to ke
 - **Sharing:** Select **Copy link** to get a page you can send to designers or agencies.
 
 ## FAQs
+
+**Can I build my Brand Kit from a brand guideline PDF?**
+
+Yes. Select **Regenerate Brand Kit**, add your PDF and, if you like, instructions. With no website, select **Create Brand Kit** and **I don't have a website**, then add at least one file.
 
 **Can I use a different look for one video?**
 
