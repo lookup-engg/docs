@@ -8,11 +8,6 @@ description: "Set up your logo, fonts, colors and tone once, from your website o
 
 Set up your brand once, and Velo applies it to every new video.
 
-{/* RE-RECORD (video, same path): the live clip still shows the old "Create from website" button and the old window. The new window has been in production since 2 Dec 2026, 21:27 IST. Do not record until Ronak signs off on the final window design. The embed below is the updated caption and aria-label for the re-recorded clip. */}
-<Frame caption="Create a Brand Kit from your website or your files, then review each tab.">
-  <video controls preload="metadata" playsInline poster="/images/brand-kit/brand-kit-poster.jpg" src="/images/brand-kit/brand-kit.mp4" aria-label="Narrated video: selecting Brand Kit in the sidebar, choosing Create Brand Kit, then reviewing the Overview, Fonts, Colors, Intro/Outro and Samples tabs" className="w-full aspect-video rounded-xl"></video>
-</Frame>
-
 ## How it works
 
 - **Velo learns from your website and your files:** Velo reads your site for your logo, colors, fonts, tone of voice and positioning. You can also add brand guidelines, decks and logos, and Velo uses those too.
@@ -104,15 +99,16 @@ When your brand changes, or you have brand files that should shape the kit, sele
 
 Adding files or instructions updates your kit and keeps your manual edits. A different website rebuilds it as a new brand.
 
-{/*
-VIDEO PLACEHOLDER (not yet generated): "Regenerate Brand Kit", narrated, 16:9, 30 seconds max.
-Story: select Regenerate Brand Kit, drop a guideline PDF, type a short instruction, select Regenerate Brand Kit, then show the updated Overview and Colors tabs and the line "Not changed by your files".
-Do not record until Ronak signs off on the final window design. Poster and mp4 paths are set when Myra approves the clip. Final embed:
-
-<Frame caption="Drop in your brand files, add an instruction and regenerate your kit.">
-  <video controls preload="metadata" playsInline poster="/images/brand-kit/brand-kit-regenerate-poster.jpg" src="/images/brand-kit/brand-kit-regenerate.mp4" aria-label="Narrated video: selecting Regenerate Brand Kit, dropping a brand guideline PDF, adding an instruction, selecting Regenerate Brand Kit, then reviewing the updated Overview and Colors tabs" className="w-full aspect-video rounded-xl"></video>
+<Frame caption="Regenerating a Brand Kit from your files">
+  <iframe
+    className="w-full aspect-video rounded-xl"
+    src="https://app.usevelo.ai/share/1378d2e3-a7d7-4315-8176-5543bc7a7112"
+    title="Regenerating a Brand Kit from your files"
+    frameBorder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowFullScreen
+  ></iframe>
 </Frame>
-*/}
 
 1. In **Brand Kit**, select **Regenerate Brand Kit**.
 2. Under **Add your brand guidelines, decks, logos or fonts**, drop your files, or select the box to choose them.
@@ -131,7 +127,7 @@ Velo reads your files and changes only what they speak to. It keeps the rest and
 - **Instructions:** Up to **2,000** characters. You can name a tagline, a logo file or a website.
 - **Brand files only:** Add files about your brand. Anything else can end up in your kit.
 - **Fonts:** A font you drop in the window goes straight to the **Fonts** tab.
-- **If your files disagree:** Your instructions come first, then the newest dated document. Guidelines come before decks. {/* NEEDED: confirm with Niranjan that this order may be stated to users. It is in the agent prompts only. */}
+- **If your files disagree:** Your instructions win over everything. Your uploaded files win over what the Brand Kit already had. Anything your files and instructions don't mention stays as it was.
 - **Your files stay in your workspace:** Velo uses the files you add for your kit only.
 - **Your edits stay:** Adding files or instructions keeps the changes you made by hand.
 - **A different website:** Change **Website** to rebuild the kit for that site as a new brand, with your files on top. This **replaces** your manual edits. Links you've already shared keep showing the brand they were sent with.
