@@ -4,9 +4,8 @@ og:description: "Invite teammates in your workspace to view or edit the same cha
 description: "Invite teammates in your workspace to view or edit the same chat and video, with one editor at a time."
 ---
 
-{/* NEEDED: Plans line. The PRs and the go-live post do not state which plans have Project collaboration. */}
 {/* Uses credits line: Notion PRD "Shared chats and Prompt commandsf" says changes use the workspace's credits, and the live dialog footer reads "Editors use your connected apps and workspace credits." Kept without numbers. */}
-**Plans:** [NEEDED: plans] · **Role:** Project owner (to invite) · **Uses credits:** Yes (for editors)
+**Plans:** All workspaces · **Role:** Project owner (to invite) · **Uses credits:** Yes (for editors)
 
 Invite teammates to view or edit the same chat and video.
 
@@ -23,20 +22,21 @@ Invite teammates to view or edit the same chat and video.
 
 ## How it works
 
-- **Invite from your workspace:** Choose **Can view** or **Can edit**. Access starts right away, and they get an email.
+- **Invite from your workspace:** Only the project owner can invite, from **Recent chats**, the chat header, or a video card in **Library** or **My videos**. Choose **Can view** or **Can edit**, then select **Invite**. Access starts when you select **Invite**, and they get an email.
 - **One chat, one video:** Everyone sees the same conversation and the same video.
 - **One editor at a time:** People with **Can edit** take turns, so nobody overwrites anyone.
 - **Names on every message:** You can see who asked for each change.
 
 ## Invite a teammate
 
-1. Open the chat and select **Invite** in the header, next to **Versions** and **Export**. You can also select **Invite** in a video's card menu in **My videos**. {/* NEEDED: the capture confirms Invite in the My videos card menu and the chat header. Confirm the Recent chats and Library menus before keeping them listed elsewhere on this page. */}
-2. In the **Invite to project** dialog, search **Add people by name or email** and choose a workspace member.
+1. Select **Invite** in the chat header, next to **Versions** and **Export**. You can also select **Invite** from a chat in **Recent chats**, or on a video card in **Library** or **My videos**. Only the project owner can invite people.
+2. In the **Invite to project** dialog, choose a workspace member from the dropdown.
 3. Choose **Can view** or **Can edit** in the permission menu. **Can view** is the default.
+4. Select **Invite**. Access starts when you select **Invite**.
 
-The dialog says **Invite workspace members to this chat.** Everyone who has access is listed under **People with access**, and you appear there as **Owner**. {/* NEEDED: the capture shows no confirm button. Check whether choosing a person adds them at once. */}
+The dialog says **Invite workspace members to this chat.** Everyone who has access is listed under **People with access**, and you appear there as **Owner**.
 
-You can invite only active members of the workspace. To change someone's access later, open **Invite** and change their permission. Changes save straight away.
+You can invite only active members of the workspace. To change the permission of someone who already has access, open **Invite** and change it. That change saves automatically.
 
 To remove someone, open their permission menu and select **Revoke access**. Their access ends at once.
 
@@ -78,7 +78,7 @@ Work Velo has already accepted keeps running to the end. Unsent drafts are kept.
 ## Good to know
 
 - **Same workspace only:** You can invite members of the project's workspace, not people outside it.
-- **If the owner leaves:** Collaborators can still read the project but can't edit it. {/* NEEDED: confirm with Sunil. Source: access.py (creator_available, project_creator_unavailable). */}
+- **If the owner leaves:** If the project owner leaves the workspace or deletes their account, their chats and videos move to the remaining workspace owner. If there is no other owner, the earliest-joined admin becomes owner. If there is no admin, the earliest-joined member becomes owner. Collaborators keep their access and can keep editing. If that owner is the only member, leaving takes them through deleting the workspace, and deleting their account deletes that workspace too.
 
 ## FAQs
 
