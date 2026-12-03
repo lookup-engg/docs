@@ -1,28 +1,41 @@
 ---
 title: "My videos"
-og:description: "Find all your Velo videos, including ones in progress, and rename, transfer or add them to a library."
-description: "Find all your Velo videos, including ones in progress, and rename, transfer or add them to a library."
+og:description: "Find all your Velo videos, including ones in progress, and rename, invite teammates or add them to a library."
+description: "Find all your Velo videos, including ones in progress, and rename, invite teammates or add them to a library."
 ---
 
-Find every video you've made, and rename, transfer or organize them.
+Find every video you've made, then rename it, add it to a library or invite teammates.
 
-<Frame caption="Find your videos, open a card menu, or transfer one to a teammate.">
-  <video autoPlay loop muted playsInline preload="metadata" poster="/images/my-videos/my-videos-poster.jpg" src="/images/my-videos/my-videos.mp4" aria-label="Silent clip: My videos in the sidebar, a video card menu, bulk select, then Transfer to a teammate" className="w-full aspect-video rounded-xl"></video>
+{/* RE-RECORD (silent clip, same path): the live clip ends on a card menu item that no longer exists. The new clip should end on the card menu showing Invite. The embed below has the updated caption and aria-label. */}
+<Frame caption="Find your videos, open a card menu, or invite a teammate.">
+  <video autoPlay loop muted playsInline preload="metadata" poster="/images/my-videos/my-videos-poster.jpg" src="/images/my-videos/my-videos.mp4" aria-label="Silent clip: My videos in the sidebar, a video card menu, bulk select, then Invite a teammate" className="w-full aspect-video rounded-xl"></video>
 </Frame>
 
 ## Video cards
 
 - **Finished videos:** Play, share or open the chat.
+- **Shared videos:** A video a teammate invited you to shows a blue collaboration icon. Hover over it to see **Shared with you**. See [Project collaboration](/organize/project-collaboration).
 - **In progress:** Videos that haven't rendered yet. Select **Open chat** to keep working.
 
 ## Manage a video
 
+<Frame caption="The My videos card menu">
+  <iframe
+    className="w-full aspect-video rounded-xl"
+    src="https://app.usevelo.ai/share/e72a5dcd-a8da-4590-8677-cdddb5573599"
+    title="The My videos card menu"
+    frameBorder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowFullScreen
+  ></iframe>
+</Frame>
+
 Open a card's **⋯** menu to:
 
 - **Convert to a template:** Turn the video into a reusable template. See [Convert to a template](/organize/convert-to-a-template).
+- **Invite:** Let a teammate in your workspace view or edit the video and its chat. See [Project collaboration](/organize/project-collaboration).
 - **Rename:** Video names can be up to **60** characters.
 - **Add to library:** Put it in one or more libraries. See [Libraries](/organize/libraries).
-- **Transfer to...:** Hand the video to another member of your workspace. Both of you get an email.
 - **Thumbnail settings:** Choose its cover image. See [Custom thumbnails](/share/custom-thumbnails).
 
 Select **Analytics** on a card to see who watched. See [Track views](/share/track-views).
@@ -32,11 +45,6 @@ To act on several videos at once, select them, then choose an action.
 <Tip>
 There's no Delete here. To delete a video, delete its chat in **Recent chats**. See [Recent chats](/organize/recent-chats).
 </Tip>
-
-## Transfer rules
-
-- **Who can transfer:** A video's owner can transfer it. Workspace owners and admins can transfer anyone's video.
-- **When:** You can't transfer a video while the agent is working on it.
 
 ## Inspiration gallery
 
@@ -54,10 +62,11 @@ It hasn't been rendered yet. Open its chat to finish it, or select **Export**.
 
 **Can I move a video to another workspace?**
 
-No. Transfer moves a video to another member of the same workspace.
+No. You can invite members of the same workspace to view or edit it. See [Project collaboration](/organize/project-collaboration).
 
 ## Recommended reading
 
 - [Recent chats](/organize/recent-chats): Where you delete a video.
 - [Libraries](/organize/libraries): Add videos to a library.
+- [Project collaboration](/organize/project-collaboration): Invite teammates to view or edit.
 - [Custom thumbnails](/share/custom-thumbnails): Set the image on each card.
