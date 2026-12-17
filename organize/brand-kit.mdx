@@ -30,9 +30,11 @@ Set up your brand once, and Velo applies it to every new video.
 
 No website? Select **I don't have a website**, then add at least one file. The button stays grey until you do.
 
+The window says you need a website, brand files, or both. What your files say replaces what Velo finds on your website, and your instructions come first, before your files and your website.
+
 Building a new kit takes a few minutes. You can leave the page while Velo works.
 
-If your workspace already has a kit, Velo reuses it, so it's ready right away. When you see **Your Brand Kit is ready**, your kit has **7** tabs, including **6** sample videos.
+If a Brand Kit already exists for your website, Velo copies it into your workspace, so it's ready right away. Only kits made from a website are copied this way. When you see **Your Brand Kit is ready**, your kit has **7** tabs, including **6** sample videos.
 
 A kit made from files alone can miss a field, such as the logo. The page then shows **Your Brand Kit needs a few more details** and lists what's missing. Add it by hand. Velo then makes the **6** sample videos about 10 minutes later.
 
@@ -77,21 +79,23 @@ Pronunciation entries tell Velo how narration should say brand names, product na
 2. Select **+ Add term**.
 3. In **Word or phrase**, enter the word as it's written (for example, velo).
 4. In **How should it sound?**, describe how it should sound in plain words (for example, "hello with a v" or "SAH-nus, not SAY-nus").
+5. Optional: keep **Generate voice for a sentence** ticked to hear your term inside a sentence. It's ticked by default, and the sentence starts as "This is the new pronunciation for" followed by your word or phrase. Change the sentence if you like, or untick the box to hear the term on its own.
 5. Select **Generate voice**. This can take up to a minute.
-6. Play the generated voice to hear how Velo says it. To hear it in another voice, choose one from the voice menu.
+6. Play the **Generated voice** to hear how Velo says it. To hear it in another voice, choose one from the voice menu.
 7. Select **Save pronunciation**.
 
 You need to generate the voice before you can save. For example, with **velo** saved as "vello", narration says "vello" and the subtitles still show "Velo".
 
-Add as many words and phrases as you need. Each one gets its own entry in the list. Choose an output voice to hear how each one sounds.
+Add as many words and phrases as you need. Each word or phrase can be up to **80** characters. Each one gets its own entry in the list. Choose an output voice to hear how each one sounds.
 
 If it doesn't sound right, change **How should it sound?** and select **Regenerate voice**. Once you save it, every new narration in your workspace uses it, including AI-generated voices and voice clones.
 
-- **Describe the sound:** Say how the word should sound in plain words (for example, "hello with a v" or "say it letter by letter").
+- **Describe the sound:** Say how the word should sound in plain words (for example, "hello with a v" or "say it letter by letter"). If Velo can't work out the sound, it shows **Couldn’t tell how “your term” should sound. Describe how it’s said, like “SAH-nus”.** Describe it another way and generate the voice again.
+- **Sentence preview:** The sentence must include your word or phrase. If it doesn't, **Generate voice** stays unavailable and the drawer says **Include “your term” in the sentence to hear it.** The sentence is only for the preview. It isn't saved, and narration says the term the way you described it.
 - **Matching:** Entries match whole words and ignore case unless you turn on **Match case**. Plurals and dotted forms (for example, Velo.ai) need their own entries.
 - **New narration only:** Entries apply to new narration, so existing videos aren't re-voiced.
 - **Access:** Members can view the list. Only admins and owners can add and edit entries.
-- **Bulk import:** Import a CSV to add or update many entries at once. Imports never delete entries, and you can review changes before they apply.
+- **Bulk import:** Import a CSV to add or update many entries at once. A term longer than **80** characters is shortened to its first 80 characters on import. Imports never delete entries, and you can review changes before they apply.
 
 <a id="regenerate-brand-kit"></a>
 <a id="update-from-files"></a>
@@ -112,11 +116,11 @@ Adding files or instructions updates your kit and keeps your manual edits. A dif
 3. In **Additional Instructions (Optional)**, which is already open, add a note if you like.
 4. Select **Regenerate Brand Kit**.
 
-The button stays grey until you add a file or an instruction.
+The button stays grey until you add a file, an instruction or a website.
 
 The instructions box shows an example. It reads: *Our tagline is "Video that works as hard as you do." Keep the tone friendly. The SVG file is our logo.*
 
-Velo reads your files and changes only what they speak to. It keeps the rest and remakes the **6** sample videos. It doesn't use credits. When it finishes, the page shows **Not changed by your files** and lists what Velo left as it was. For example: *Not changed by your files: heading font, body font, logo, overview, positioning, aesthetics, colour usage notes*.
+Velo reads your files and changes only what they speak to. It keeps the rest and remakes the **6** sample videos. It doesn't use credits. When it finishes, the page shows **Not changed by this update** and lists what Velo left as it was. For example: _Not changed by this update: heading font, body font, logo, overview, positioning, aesthetics, colour usage notes_.
 
 - **Who can do it:** Admins and owners.
 - **File types:** PDF, PPTX, DOCX, TXT, MD, PNG, JPG, WEBP, SVG, ZIP and fonts. The window lists them under **Supported**. MP4 isn't supported here.
@@ -125,8 +129,9 @@ Velo reads your files and changes only what they speak to. It keeps the rest and
 - **Brand files only:** Add files about your brand. Anything else can end up in your kit.
 - **Fonts:** A font you drop in the window goes straight to the **Fonts** tab.
 - **If your files disagree:** Your instructions win over everything. Your uploaded files win over what the Brand Kit already had. Anything your files and instructions don't mention stays as it was.
-- **Your files stay in your workspace:** Velo uses the files you add for your kit only.
+- **How your files are used:** A Brand Kit is copied to another workspace only when it was made from a website. If another workspace enters the same website, it gets a copy. A kit made from your uploaded files, and any edits you make to it, is never copied to other workspaces and stays in your workspace.
 - **Your edits stay:** Adding files or instructions keeps the changes you made by hand.
+- **Your own website:** To get the latest kit for your website, enter your kit's own website in **Website** and add no files or instructions. Under the button, the window says **You get the latest Brand Kit for this website. Manual edits made for the current kit are dropped.** If a newer kit exists for that website, Velo copies it in and shows **Your Brand Kit now has the latest version for this website.** Otherwise your kit stays as it is, and Velo shows **Your Brand Kit is already the latest version for this website.**
 - **A different website:** Change **Website** to rebuild the kit for that site as a new brand, with your files on top. This **replaces** your manual edits. Links you've already shared keep showing the brand they were sent with.
 - **Logo:** If your kit has no logo, Velo looks for one in your documents. If it can't tell which image is the logo, it leaves the logo empty. Or name a logo file in your instructions.
 - **Another brand's files:** If your files look like a different brand, Velo shows **Velo didn't update your Brand Kit**. Your kit and sample videos stay as they were.
@@ -144,25 +149,27 @@ A different website replaces your manual edits. Copy down any changes you want t
 
 ## FAQs
 
-**Can I build my Brand Kit from a brand guideline PDF?**
+<AccordionGroup>
+  <Accordion title="Can I build my Brand Kit from a brand guideline PDF?">
+    Yes. Select **Regenerate Brand Kit**, add your PDF and, if you like, instructions. With no website, select **Create Brand Kit** and **I don't have a website**, then add at least one file.
+  </Accordion>
 
-Yes. Select **Regenerate Brand Kit**, add your PDF and, if you like, instructions. With no website, select **Create Brand Kit** and **I don't have a website**, then add at least one file.
+  <Accordion title="Can I use a different look for one video?">
+    Yes. Ask for it in your prompt (for example, "use a dark background for this video"). Velo asks whether to apply it to this video only or save it to your kit.
+  </Accordion>
 
-**Can I use a different look for one video?**
+  <Accordion title="Will my existing videos update when I change my Brand Kit?">
+    No. To update an older video, open its chat and ask Velo to apply your current Brand Kit.
+  </Accordion>
 
-Yes. Ask for it in your prompt (for example, "use a dark background for this video"). Velo asks whether to apply it to this video only or save it to your kit.
+  <Accordion title="Can a workspace have more than one Brand Kit?">
+    No. Each workspace has one Brand Kit. For a second brand, such as another product or a client, create a separate workspace.
+  </Accordion>
 
-**Will my existing videos update when I change my Brand Kit?**
-
-No. To update an older video, open its chat and ask Velo to apply your current Brand Kit.
-
-**Can a workspace have more than one Brand Kit?**
-
-No. Each workspace has one Brand Kit. For a second brand, such as another product or a client, create a separate workspace.
-
-**Can I create a Brand Kit on the Free plan?**
-
-Yes, if your workspace was created with a work email. Workspaces created with a personal email need Pro or Ultra, which your workspace owner can upgrade to.
+  <Accordion title="Can I create a Brand Kit on the Free plan?">
+    Yes, if your workspace was created with a work email. Workspaces created with a personal email need Pro or Ultra, which your workspace owner can upgrade to.
+  </Accordion>
+</AccordionGroup>
 
 ## Recommended reading
 

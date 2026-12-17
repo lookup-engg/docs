@@ -26,7 +26,37 @@ Invite your team, give each person the right role, and share one workspace's vid
 4. Enter their email and choose a role.
 5. Send the invite.
 
-Invites expire after **7** days. If your plan's seats are all taken, the invite fails with **seat limit reached**.
+Invites expire after **7** days. If your plan's seats are all taken, the invite fails with **seat limit reached**. A pending invite holds a seat until it's accepted or cleared.
+
+## Manage invitations
+
+Admins and owners can see and manage every invitation from **Members**.
+
+1. Open the workspace menu, then select **Settings**.
+2. Under **Workspace**, select **Members**.
+3. Select the **Invitations** tab. Its count shows pending invitations only.
+
+<Frame caption="A pending invitation with Resend and Revoke invite.">
+  <img
+    src="/images/workspace-members-and-roles/workspace-members-and-roles-manage-invitations.png"
+    alt="The Invitations tab in Members settings, filtered to Pending, with Resend and Revoke invite next to a pending invitation."
+    className="w-full rounded-xl"
+    width={1556}
+    height={440}
+  />
+</Frame>
+
+The list opens on **Pending**, so accepted invitations are hidden. Use the status filter to switch to **All statuses**, **Accepted**, **Expired**, **Revoked** or **Declined**. With **All statuses**, pending invitations come first. To find one, search by email.
+
+| Status | What you can do |
+| --- | --- |
+| Pending | **Resend** or **Revoke invite** |
+| Expired | **Resend** or **Remove** |
+
+- **Resend a pending invitation:** It keeps the seat it already holds, so it works even when your workspace is full. Velo shows **Invitation resent**.
+- **Resend an expired invitation:** It needs a free seat. When all seats are taken, **Resend** is disabled, and hovering over it says **No free seats. Revoke a pending invitation or upgrade your plan to resend this one.**
+- **Revoke invite:** Cancels a pending invitation. Velo shows **Invitation revoked**.
+- **Remove:** Clears an expired invitation and records it as **Revoked**. Velo shows **Invitation removed**.
 
 ## What each role can do
 
@@ -63,21 +93,27 @@ If the owner leaves or deletes their account, the admin who joined earliest beco
 
 ## FAQs
 
-**Why did my invite fail?**
+<AccordionGroup>
+  <Accordion title="Why did my invite fail?">
+    Either all seats are taken, or the invite is more than **7** days old. Free a seat or upgrade, then select **Resend** on the invitation, or send a new invite. See [Manage invitations](#manage-invitations).
+  </Accordion>
 
-Either all seats are taken, or the invite is more than **7** days old. Free a seat or upgrade, then send a new invite.
+  <Accordion title="How do I resend or cancel an invitation?">
+    In **Members**, open the **Invitations** tab. Select **Resend** on a pending or expired invitation. Select **Revoke invite** to cancel a pending one, or **Remove** to clear an expired one. See [Manage invitations](#manage-invitations).
+  </Accordion>
 
-**How do I add more seats?**
+  <Accordion title="How do I add more seats?">
+    Free includes 1 seat. Pro and Ultra can each add up to 3 seats. For more, [book a demo](https://usevelo.ai/book-a-demo/) to talk about Enterprise. See [Plans and pricing](/plans-and-account/plans-and-pricing).
+  </Accordion>
 
-Free includes 1 seat. Pro and Ultra can each add up to 3 seats. For more, [book a demo](https://usevelo.ai/book-a-demo/) to talk about Enterprise. See [Plans and pricing](/plans-and-account/plans-and-pricing).
+  <Accordion title="Can I make someone else the owner?">
+    No. A workspace has one owner, and ownership passes on automatically when the owner leaves. See [Ownership handover](#ownership-handover).
+  </Accordion>
 
-**Can I make someone else the owner?**
-
-No. A workspace has one owner, and ownership passes on automatically when the owner leaves. See [Ownership handover](#ownership-handover).
-
-**Can every teammate see my chats?**
-
-No. A chat stays private until you invite someone. Workspace role does not grant access to other people's chats. See [Project collaboration](/organize/project-collaboration).
+  <Accordion title="Can every teammate see my chats?">
+    No. A chat stays private until you invite someone. Workspace role does not grant access to other people's chats. See [Project collaboration](/organize/project-collaboration).
+  </Accordion>
+</AccordionGroup>
 
 ## Recommended reading
 
