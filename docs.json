@@ -46,7 +46,7 @@
               "create/turn-a-url-into-a-video",
               "create/review-your-script",
               "create/get-better-results",
-              "create/velo-companion-extension"
+              "create/velo-extension"
             ]
           },
           {
@@ -398,16 +398,6 @@
       "permanent": true
     },
     {
-      "source": "/chrome-extension/update-extension",
-      "destination": "/create/velo-companion-extension",
-      "permanent": true
-    },
-    {
-      "source": "/chrome-extension/reinstall-extension",
-      "destination": "/create/velo-companion-extension",
-      "permanent": true
-    },
-    {
       "source": "/editing-velo/audio-settings",
       "destination": "/edit/music-and-audio",
       "permanent": true
@@ -555,21 +545,6 @@
     {
       "source": "/editing-velo/scripts",
       "destination": "/create/review-your-script",
-      "permanent": true
-    },
-    {
-      "source": "/chrome-extension/installation",
-      "destination": "/create/velo-companion-extension",
-      "permanent": true
-    },
-    {
-      "source": "/chrome-extension/reinstall",
-      "destination": "/create/velo-companion-extension",
-      "permanent": true
-    },
-    {
-      "source": "/chrome-extension/update",
-      "destination": "/create/velo-companion-extension",
       "permanent": true
     },
     {
@@ -765,6 +740,36 @@
     {
       "source": "/assisted-recording/common-issues",
       "destination": "/help/fix-a-problem",
+      "permanent": true
+    },
+    {
+      "source": "/create/velo-companion-extension",
+      "destination": "/create/velo-extension",
+      "permanent": true
+    },
+    {
+      "source": "/chrome-extension/update-extension",
+      "destination": "/create/velo-extension",
+      "permanent": true
+    },
+    {
+      "source": "/chrome-extension/reinstall-extension",
+      "destination": "/create/velo-extension",
+      "permanent": true
+    },
+    {
+      "source": "/chrome-extension/installation",
+      "destination": "/create/velo-extension",
+      "permanent": true
+    },
+    {
+      "source": "/chrome-extension/reinstall",
+      "destination": "/create/velo-extension",
+      "permanent": true
+    },
+    {
+      "source": "/chrome-extension/update",
+      "destination": "/create/velo-extension",
       "permanent": true
     }
   ]
